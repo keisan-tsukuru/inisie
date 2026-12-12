@@ -102,27 +102,10 @@ h2 { margin-top: 0; color: var(--accent); }
   background: #273754;
 }
 
-.home-grid {
+.grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: minmax(0, 1fr);
-}
-
-.home-grid > .panel,
-.home-grid > .panel > :last-child {
-  margin-bottom: 0;
-}
-
-.home-grid h2 { margin-bottom: 0.65rem; }
-.home-grid > .panel:not(.home-intro) h2 { font-size: 1.2rem; }
-.home-grid p,
-.home-grid ul { margin-top: 0; }
-.home-grid p,
-.home-grid li { text-wrap: pretty; }
-
-@media (min-width: 720px) {
-  .home-grid { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
-  .home-intro { grid-row: span 2; }
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
 }
 
 ul { padding-left: 1.2rem; }
